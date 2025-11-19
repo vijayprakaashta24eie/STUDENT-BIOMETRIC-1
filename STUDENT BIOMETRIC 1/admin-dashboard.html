@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+    <h2>Admin Dashboard</h2>
+
+    <h3>Add Student</h3>
+    <input type="text" id="studId" placeholder="Student ID">
+    <input type="text" id="faceId" placeholder="Face ID (text)">
+    <button onclick="addStudent()">Add Student</button>
+
+    <h3>Student List</h3>
+    <div id="studentTable"></div>
+
+    <h3>Attendance Logs</h3>
+    <button onclick="downloadLogs()">Download Logs</button>
+    <div id="attendanceLogs"></div>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
